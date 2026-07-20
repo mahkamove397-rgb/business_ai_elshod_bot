@@ -1,2 +1,2 @@
-# business_ai_elshod_bot
+# YordamchiAI
 AI Business Assistant Telegram Bot
